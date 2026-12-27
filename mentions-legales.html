@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' blob: https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' blob: https://api.web3forms.com https://eu.i.posthog.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; object-src 'none'; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mentions légales · NEPSEE</title>
@@ -72,7 +72,7 @@ footer p{margin:0;color:var(--smoke)}
 <main>
   <p class="label">Informations légales</p>
   <h1>Mentions légales</h1>
-  <p class="maj">Mise à jour le 11 décembre 2026</p>
+  <p class="maj">Mise à jour le 27 décembre 2026</p>
   <nav class="toc" aria-label="Sommaire"><a href="#editeur">Éditeur</a><a href="#publication">Publication</a><a href="#hebergement">Hébergement</a><a href="#propriete">Propriété intellectuelle</a><a href="#responsabilite">Responsabilité</a><a href="#donnees">Données</a><a href="#credits">Crédits</a><a href="#droit">Droit applicable</a></nav>
   
 <h2 id="editeur">Éditeur du site</h2>
@@ -107,7 +107,7 @@ footer p{margin:0;color:var(--smoke)}
 <p>Les liens vers des sites tiers sont fournis pour information. NEPSEE n’exerce aucun contrôle sur leur contenu et décline toute responsabilité à leur égard.</p>
 
 <h2 id="donnees">Données personnelles et cookies</h2>
-<p>Le traitement des données transmises par le formulaire de demande de devis est décrit dans la <a href="confidentialite.html">politique de confidentialité</a>. Ce site ne dépose aucun cookie publicitaire ni aucun traceur de mesure d’audience.</p>
+<p>Le traitement des données transmises par le formulaire de demande de devis est décrit dans la <a href="confidentialite.html">politique de confidentialité</a>. Ce site ne dépose aucun cookie publicitaire ni de mesure d’audience. Sa fréquentation est mesurée sans cookie avec PostHog, dans les conditions décrites dans cette même politique.</p>
 
 <h2 id="credits">Crédits</h2>
 <p>Conception et contenus&nbsp;: NEPSEE. Photographies&nbsp;: <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a>, utilisées conformément à la licence Unsplash&nbsp;; elles illustrent les types de locaux entretenus et ne représentent pas des clients de NEPSEE. Typographies&nbsp;: Gotham (identité de marque), Montserrat, DM Sans et Geist Mono (licence SIL Open Font License), hébergées sur le site. Animations&nbsp;: GSAP, Lenis et three.js. Modèle 3D du fourgon&nbsp;: d’après «&nbsp;FIAT DUCATO VAN 2023&nbsp;» (<a href="https://sketchfab.com/3d-models/fiat-ducato-van-2023-719410abfa414f399600a07ec2a3b2f4" rel="noopener" target="_blank">Sketchfab</a>) par DR1KING100K, sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener" target="_blank">CC BY 4.0</a>, modifié par NEPSEE (toit surélevé, marquage, simplification).</p>
@@ -120,5 +120,6 @@ footer p{margin:0;color:var(--smoke)}
   <p>© 2026 NEPSEE SARL · Lyon</p>
   <nav aria-label="Informations légales"><a href="mentions-legales.html" aria-current="page">Mentions légales</a><a href="cgv.html">CGV</a><a href="confidentialite.html">Confidentialité</a></nav>
 </footer>
+<script type="module" src="js/audience.js"></script>
 </body>
 </html>

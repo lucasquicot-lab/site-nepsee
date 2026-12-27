@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' blob: https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' blob: https://api.web3forms.com https://eu.i.posthog.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; object-src 'none'; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Politique de confidentialité · NEPSEE</title>
@@ -72,7 +72,7 @@ footer p{margin:0;color:var(--smoke)}
 <main>
   <p class="label">Données personnelles</p>
   <h1>Politique de confidentialité</h1>
-  <p class="maj">Mise à jour le 11 décembre 2026</p>
+  <p class="maj">Mise à jour le 27 décembre 2026</p>
   <nav class="toc" aria-label="Sommaire"><a href="#responsable">Responsable</a><a href="#donnees">Données</a><a href="#finalites">Finalités</a><a href="#destinataires">Destinataires</a><a href="#conservation">Conservation</a><a href="#droits">Vos droits</a><a href="#cookies">Cookies</a></nav>
   
 <h2 id="responsable">Responsable du traitement</h2>
@@ -85,19 +85,22 @@ footer p{margin:0;color:var(--smoke)}
   <li>informations sur vos locaux&nbsp;: type de locaux, surface, fréquence et horaires souhaités, code postal et ville&nbsp;;</li>
   <li>toute précision que vous choisissez d’ajouter dans le champ libre.</li>
 </ul>
+<p>Lorsque vous naviguez sur le site, nous mesurons également sa fréquentation&nbsp;: pages consultées, site de provenance, type d’appareil et de navigateur, clic sur notre numéro de téléphone, début et envoi d’une demande de devis. Le contenu saisi dans les formulaires n’est jamais transmis à l’outil de mesure d’audience.</p>
 
 
 <h2 id="finalites">Finalités et base légale</h2>
 <p>Ces données servent uniquement à répondre à votre demande&nbsp;: vous recontacter, organiser une visite de vos locaux, établir un devis puis, le cas échéant, assurer le suivi de la relation commerciale. Ce traitement repose sur l’exécution de mesures précontractuelles prises à votre demande (article 6.1.b du RGPD).</p>
+<p>La mesure d’audience sert uniquement à comprendre l’utilisation du site et à l’améliorer. Elle repose sur l’intérêt légitime de NEPSEE (article 6.1.f du RGPD).</p>
 <p>Vos données ne sont ni vendues, ni louées, ni utilisées pour de la prospection par des tiers.</p>
 
 <h2 id="destinataires">Destinataires</h2>
-<p>Les données sont destinées exclusivement à NEPSEE. Les informations du formulaire sont transmises par le service d’envoi Web3Forms (web3forms.com), qui les achemine par courrier électronique jusqu’à NEPSEE. Le site est hébergé par GitHub, Inc. (États-Unis). Ces prestataires techniques peuvent traiter les données hors de l’Union européenne.</p>
+<p>Les données sont destinées exclusivement à NEPSEE. Les informations du formulaire sont transmises par le service d’envoi Web3Forms (web3forms.com), qui les achemine par courrier électronique jusqu’à NEPSEE. La mesure d’audience est assurée par PostHog (posthog.com), dont les serveurs utilisés pour ce site sont situés dans l’Union européenne (Francfort, Allemagne). Le site est hébergé par GitHub, Inc. (États-Unis). Ces prestataires techniques peuvent traiter les données hors de l’Union européenne.</p>
 
 <h2 id="conservation">Durée de conservation</h2>
 <ul>
   <li>Demande sans suite&nbsp;: trois ans à compter du dernier échange, puis suppression.</li>
   <li>Demande suivie d’un contrat&nbsp;: pendant la durée de la relation commerciale, puis selon les durées légales applicables (dix ans pour les pièces comptables).</li>
+  <li>Mesure d’audience&nbsp;: un an, délai à l’issue duquel les données sont supprimées par PostHog lors de ses purges périodiques.</li>
 </ul>
 
 <h2 id="droits">Vos droits</h2>
@@ -105,7 +108,9 @@ footer p{margin:0;color:var(--smoke)}
 <p>Pour exercer ces droits, écrivez à <a href="mailto:contact@nepsee.fr">contact@nepsee.fr</a> ou à NEPSEE, 47 cours de la Liberté, 69003 Lyon. Nous répondons dans un délai d’un mois. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="noopener" target="_blank">www.cnil.fr</a>) ou, en Suisse, au Préposé fédéral à la protection des données et à la transparence (<a href="https://www.edoeb.admin.ch/fr" rel="noopener" target="_blank">PFPDT</a>).</p>
 
 <h2 id="cookies">Cookies et traceurs</h2>
-<p>Ce site ne dépose aucun cookie publicitaire, de réseau social ni de mesure d’audience. Les polices de caractères et les scripts sont hébergés sur le site lui-même. Votre navigation n’est transmise à aucun service tiers. Aucun bandeau de consentement n’est donc nécessaire.</p>
+<p>Ce site ne dépose aucun cookie publicitaire, de réseau social ni de mesure d’audience. Les polices de caractères et les scripts sont hébergés sur le site lui-même.</p>
+<p>La fréquentation est mesurée avec PostHog, configuré sans cookie, sans stockage d’information dans votre navigateur et sans enregistrement de votre écran. Pour compter les visites, PostHog calcule sur ses serveurs un identifiant anonymisé à partir de la date du jour, de l’adresse IP, du navigateur et du nom du site. Cet identifiant change chaque jour. L’adresse IP n’est pas conservée avec les données de fréquentation.</p>
+<p>Vous pouvez vous opposer à cette mesure en activant dans votre navigateur le signal «&nbsp;Global Privacy Control&nbsp;» ou «&nbsp;Do Not Track&nbsp;»&nbsp;: le site n’envoie alors aucune donnée à PostHog. Vous pouvez aussi nous écrire à <a href="mailto:contact@nepsee.fr">contact@nepsee.fr</a>.</p>
 
 <h2 id="securite">Sécurité</h2>
 <p>Le site est servi en HTTPS. Le formulaire filtre les envois automatisés et les données reçues ne sont accessibles qu’à NEPSEE.</p>
@@ -115,5 +120,6 @@ footer p{margin:0;color:var(--smoke)}
   <p>© 2026 NEPSEE SARL · Lyon</p>
   <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="cgv.html">CGV</a><a href="confidentialite.html" aria-current="page">Confidentialité</a></nav>
 </footer>
+<script type="module" src="js/audience.js"></script>
 </body>
 </html>
